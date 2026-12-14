@@ -1,0 +1,13 @@
+﻿docker :  Container medagenda-monitoramento-docker-exporter-1 Running 
+At C:\Users\franc\Documents\projetos\faculdade\med-agenda\repo\jmeter\scripts\1-smoke.ps1:4 char:1
++ docker compose -f (Join-Path $J 'monitoramento\docker-compose.yml') u ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container meda...rter-1 Running :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container medagenda-monitoramento-mongodb-exporter-1 Running 
+ Container medagenda-monitoramento-influxdb-1 Running 
+ Container medagenda-monitoramento-grafana-1 Running 
+ Container medagenda-monitoramento-prometheus-1 Running 
+ Container medagenda-monitoramento-docker-exporter-1 Restarting 
+ Container medagenda-monitoramento-docker-exporter-1 Started 

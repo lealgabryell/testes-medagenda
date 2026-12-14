@@ -1,0 +1,22 @@
+﻿Data: 2026-12-14T13:53:11.7637579-03:00
+
+
+Name                      : 11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz
+NumberOfCores             : 4
+NumberOfLogicalProcessors : 8
+
+
+
+
+RAM_GB=15.8
+Microsoft Windows 11 Pro 10.0.26200
+--- Java
+openjdk version "17.0.13" 2024-10-15 LTS
+OpenJDK Runtime Environment Microsoft-10376486 (build 17.0.13+11-LTS)
+OpenJDK 64-Bit Server VM Microsoft-10376486 (build 17.0.13+11-LTS, mixed mode, sharing)
+--- JMeter
+The system cannot find the path specified.
+--- Docker
+Client 29.8.1 / Server 29.8.1
+Docker Compose version v5.5.1
+Docker VM: CPUs=8 Mem=8214568960 OS=Docker Desktop Kernel=5.15.167.4-microsoft-standard-WSL2

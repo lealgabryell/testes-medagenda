@@ -1,0 +1,10 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797269267727,163,01 Login,200,OK,Usuários da clínica 1-1,text,true,,851,278,1,1,http://localhost:3000/api/auth/login,163,0,11
+1797269269180,44,02 Painel inicial,200,OK,Usuários da clínica 1-1,text,true,,4466,435,1,1,http://localhost:3000/api/dashboard,44,0,0
+1797269271651,12,03 Notificações não lidas,200,OK,Usuários da clínica 1-1,text,true,,280,447,1,1,http://localhost:3000/api/notificacoes/contagem,12,0,0
+1797269272983,14,04 Médicos ativos,200,OK,Usuários da clínica 1-1,text,true,,1473,433,1,1,http://localhost:3000/api/medicos,14,0,0
+1797269274380,15,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-1,text,true,,315,483,1,1,http://localhost:3000/api/medicos/6b202700b303bcafd275c037/horarios?data=2026-12-15,15,0,0
+1797269276125,21,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-1,text,true,,4616,451,1,1,http://localhost:3000/api/consultas?data=2026-12-14,21,0,0
+1797269278084,19,02 Painel inicial,200,OK,Usuários da clínica 1-1,text,true,,4466,435,1,1,http://localhost:3000/api/dashboard,19,0,0
+1797269280812,7,03 Notificações não lidas,200,OK,Usuários da clínica 1-1,text,true,,280,447,1,1,http://localhost:3000/api/notificacoes/contagem,7,0,0
+1797269283358,13,04 Médicos ativos,200,OK,Usuários da clínica 1-1,text,true,,1473,433,1,1,http://localhost:3000/api/medicos,13,0,0

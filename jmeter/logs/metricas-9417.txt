@@ -1,0 +1,32 @@
+﻿# HELP dockerstats_cpu_percent CPU do conteiner como no docker stats (100 = 1 nucleo)
+# TYPE dockerstats_cpu_percent gauge
+dockerstats_cpu_percent{name="medagenda-monitoramento-grafana-1"} 1.082
+dockerstats_cpu_percent{name="medagenda-monitoramento-docker-exporter-1"} 0.239
+dockerstats_cpu_percent{name="medagenda-monitoramento-influxdb-1"} 0.088
+dockerstats_cpu_percent{name="medagenda-mongo-1"} 1.564
+dockerstats_cpu_percent{name="medagenda-monitoramento-prometheus-1"} 0.000
+dockerstats_cpu_percent{name="medagenda-monitoramento-mongodb-exporter-1"} 0.027
+dockerstats_cpu_percent{name="medagenda-web-1"} 0.000
+dockerstats_cpu_percent{name="medagenda-api-1"} 0.175
+# TYPE dockerstats_memory_usage_bytes gauge
+dockerstats_memory_usage_bytes{name="medagenda-monitoramento-grafana-1"} 90619904
+dockerstats_memory_usage_bytes{name="medagenda-monitoramento-docker-exporter-1"} 10780672
+dockerstats_memory_usage_bytes{name="medagenda-monitoramento-influxdb-1"} 24203264
+dockerstats_memory_usage_bytes{name="medagenda-mongo-1"} 242135040
+dockerstats_memory_usage_bytes{name="medagenda-monitoramento-prometheus-1"} 85004288
+dockerstats_memory_usage_bytes{name="medagenda-monitoramento-mongodb-exporter-1"} 30294016
+dockerstats_memory_usage_bytes{name="medagenda-web-1"} 8773632
+dockerstats_memory_usage_bytes{name="medagenda-api-1"} 56832000
+# TYPE dockerstats_memory_limit_bytes gauge
+dockerstats_memory_limit_bytes{name="medagenda-monitoramento-grafana-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-monitoramento-docker-exporter-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-monitoramento-influxdb-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-mongo-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-monitoramento-prometheus-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-monitoramento-mongodb-exporter-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-web-1"} 8214568960
+dockerstats_memory_limit_bytes{name="medagenda-api-1"} 8214568960
+# TYPE dockerstats_containers gauge
+dockerstats_containers 8
+dockerstats_up 1
+

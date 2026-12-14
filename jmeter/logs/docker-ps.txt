@@ -1,0 +1,12 @@
+﻿medagenda-monitoramento-grafana-1 | grafana/grafana:11.6.0 | Up 30 seconds
+medagenda-monitoramento-influxdb-1 | influxdb:1.8 | Up 44 seconds
+medagenda-monitoramento-prometheus-1 | prom/prometheus:v3.5.0 | Up 31 seconds
+medagenda-monitoramento-mongodb-exporter-1 | percona/mongodb_exporter:0.40 | Up 31 seconds
+medagenda-monitoramento-docker-exporter-1 | prometheusnet/docker_exporter:latest | Up 31 seconds
+medagenda-web-1 | medagenda-web | Up About a minute
+medagenda-api-1 | medagenda-api | Up About a minute
+medagenda-mongo-1 | mongo:7 | Up About a minute (healthy)
+luft-web-1 | luft-web | Up 22 hours
+luft-tunel-1 | cloudflare/cloudflared:2026.12.0 | Up 22 hours
+luft-api-1 | 796c2328e2b9 | Up 39 hours (healthy)
+luft-db-1 | postgres:16-alpine | Up 39 hours (healthy)
