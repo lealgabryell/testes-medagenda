@@ -1,0 +1,13 @@
+﻿
+Count Name                                 
+----- ----                                 
+    1 01 Login, 200, true                  
+    2 02 Painel inicial, 200, true         
+    2 03 Notificações não lidas, 200, true 
+    2 04 Médicos ativos, 200, true         
+    1 05 Horários livres (RNF03), 200, true
+    1 06 Agenda do dia (RNF03), 200, true  
+
+
+
+

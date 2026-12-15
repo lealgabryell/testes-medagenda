@@ -1,0 +1,4 @@
+﻿NAME                IMAGE           COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+medagenda-api-1     medagenda-api   "docker-entrypoint.sÔÇª"   api       56 minutes ago   Up 56 minutes             0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+medagenda-mongo-1   mongo:7         "docker-entrypoint.sÔÇª"   mongo     56 minutes ago   Up 56 minutes (healthy)   0.0.0.0:27017->27017/tcp, [::]:27017->27017/tcp
+medagenda-web-1     medagenda-web   "/docker-entrypoint.ÔÇª"   web       56 minutes ago   Up 56 minutes             0.0.0.0:8080->80/tcp, [::]:8080->80/tcp

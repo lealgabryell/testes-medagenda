@@ -1,0 +1,33 @@
+[2026-12-14 13:53:11] === 0 PREPARAR ===
+[2026-12-14 13:53:17] Subindo o MedAgenda em C:\Users\franc\Documents\projetos\faculdade\med-agenda\repo\jmeter\..\..\medagenda
+[2026-12-14 13:54:04] API no ar (401 = pede login, como esperado)
+[2026-12-14 13:54:04] Subindo a stack de monitoramento
+[2026-12-14 13:55:37] InfluxDB ok
+[2026-12-14 13:55:37] 0-preparar concluido
+[2026-12-14 13:56:57] === 1 SMOKE (Passo 6: 1 usuario, 20 s) ===
+[2026-12-14 13:56:57] Restaurando dados do MedAgenda (npm run seed)
+[2026-12-14 13:57:00] 1-smoke concluido
+[2026-12-14 14:06:31] === 1 SMOKE (Passo 6: 1 usuario, 20 s) ===
+[2026-12-14 14:06:31] JMeter: C:\Users\franc\Documents\projetos\faculdade\med-agenda\repo\jmeter\..\..\ferramentas\apache-jmeter-5.6.3\bin\jmeter.bat
+[2026-12-14 14:06:48] Restaurando dados do MedAgenda (npm run seed)
+[2026-12-14 14:07:08] 1-smoke concluido
+[2026-12-14 14:07:11] === 4 CARGA + STRESS automatico ===
+[2026-12-14 14:27:20] smoke.jtl nao existe; rodando o smoke agora
+[2026-12-14 14:27:20] === 1 SMOKE (Passo 6: 1 usuario, 20 s) ===
+[2026-12-14 14:27:20] JMeter: C:\Users\franc\Documents\projetos\faculdade\med-agenda\ferramentas\apache-jmeter-5.6.3\bin\jmeter.bat
+[2026-12-14 14:27:27] Restaurando dados do MedAgenda (npm run seed)
+[2026-12-14 14:28:05] 1-smoke concluido
+[2026-12-14 14:28:05] Smoke: 9 amostras, 6 requisicoes distintas, 0 falhas
+[2026-12-14 14:28:05] === 2 CARGA (50 usuarios, 5 min) ===
+[2026-12-14 14:28:05] Restaurando dados do MedAgenda (npm run seed)
+[2026-12-14 14:28:17] Inicio do teste de carga
+[2026-12-14 14:33:22] Fim do teste de carga
+[2026-12-14 14:33:23] 2-carga concluido
+[2026-12-14 14:33:23] Pausa de 2 min entre carga e stress
+[2026-12-14 14:35:24] === 3 STRESS (degraus 50-100-150-200-300-400 + recuperacao, 15 min) ===
+[2026-12-14 14:35:24] Restaurando dados do MedAgenda (npm run seed)
+[2026-12-14 14:35:37] Inicio do teste de stress
+[2026-12-14 14:50:45] Fim do teste de stress
+[2026-12-14 14:50:46] 3-stress concluido
+[2026-12-14 14:50:46] 4-carga-e-stress concluido
+[2026-12-14 17:01:35] Abrindo o JMeter (GUI) com carga.jmx
